@@ -1,12 +1,12 @@
 /* ============ بلا قواعد ============ */
 :root{
-  --paper:#f2f0ec;
-  --paper-2:#e7e3dc;
-  --ink:#111110;
-  --ink-2:#17161a;
-  --soft:#6b665e;
-  --line:#d5d0c7;
-  --accent:#e23a52;
+  --paper:#f4f1e8;
+  --paper-2:#e7e1d1;
+  --ink:#15140f;
+  --ink-2:#1b1a14;
+  --soft:#6d6555;
+  --line:#d8d1bf;
+  --accent:#e2571f;
   --font-ar:'Almarai',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-la:'Anton','Almarai',sans-serif;
   --r:4px;
@@ -87,7 +87,7 @@ h1,h2,h3,p{margin:0}
 .hero{
   padding:78px var(--pad) 34px;text-align:center;
   min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  background:radial-gradient(120% 80% at 50% 0%,#faf8f5 0%,var(--paper) 52%,#ece8e1 100%);
+  background:radial-gradient(120% 80% at 50% 0%,#fbf9f2 0%,var(--paper) 52%,#e9e3d3 100%);
 }
 .hero-title{
   font-weight:800;font-size:clamp(42px,12.5vw,120px);line-height:.94;
@@ -191,7 +191,7 @@ h1,h2,h3,p{margin:0}
   transition:background .35s;
 }
 .card-tile .hoodie{width:76%;transition:transform .5s cubic-bezier(.2,.85,.2,1)}
-.card:hover .card-tile{background:#e0dbd2}
+.card:hover .card-tile{background:#ded7c4}
 .card:hover .card-tile .hoodie{transform:translateY(-5px) rotate(-1.4deg) scale(1.02)}
 .card-tag{
   position:absolute;top:8px;right:8px;background:var(--ink);color:var(--paper);
