@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بلا قواعد — مفيش قواعد. ستايل وبس.</title>
+<meta name="description" content="بلا قواعد — هوديز قطن مصري 400 جرام، قصّة أوفرسايز، دفعة الشتاء 2026. توصيل لكل المحافظات ودفع عند الاستلام.">
+<meta name="theme-color" content="#111110">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <nav class="topbar-nav" aria-label="التنقل">
+    <a href="#products">الدروب</a>
+    <a href="#story">البراند</a>
+    <a href="#sizes">المقاسات</a>
+  </nav>
+  <a class="topbar-mark" href="#top" aria-label="بلا قواعد — الرئيسية">
+    <span class="mark-word">بلا قواعد</span>
+    <span class="mark-latin">BILA QAWAED</span>
+  </a>
+  <button class="topbar-cart" id="cartBtn" type="button">
+    <span>السلة</span>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="kicker reveal">دفعة الشتاء 2026 <span class="dot">•</span> كمية محدودة</p>
+    <h1 class="hero-title reveal">
+      <span class="t-dark">مفيش قواعد.</span>
+      <span class="t-accent">ستايل وبس.</span>
+    </h1>
+    <p class="hero-sub reveal">هوديز قطن مصري 400 جرام، قصّة واسعة، وتفاصيل تتعمل مرة واحدة في السنة. اختار من الرصيف، علّق اللي يعجبك في السلة، وسيبه علينا.</p>
+
+    <div class="rail reveal" id="rail">
+      <div class="rail-bar" aria-hidden="true">
+        <span class="rail-cap rail-cap-r"></span>
+        <span class="rail-cap rail-cap-l"></span>
+      </div>
+      <div class="rail-track" id="railTrack" role="listbox" aria-label="هوديز الدروب" tabindex="0"></div>
+    </div>
+
+    <div class="rail-meta reveal">
+      <div class="rail-info">
+        <span class="rail-name" id="railName">ستايل وبس</span>
+        <span class="rail-sub" id="railSub">قطن 400 جرام · أسود</span>
+      </div>
+      <span class="rail-price" id="railPrice">890 ج.م</span>
+      <button class="btn btn-dark" id="railCta" type="button">تسوق الهودي <span class="arr">←</span></button>
+    </div>
+
+    <div class="rail-dots" id="railDots" aria-hidden="true"></div>
+    <p class="scroll-cue">اسحب الرصيف <span class="cue-line"></span></p>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>توصيل مجاني فوق 1500 ج.م</span><span class="tick-dot">✦</span>
+      <span>استبدال 14 يوم</span><span class="tick-dot">✦</span>
+      <span>دفع عند الاستلام</span><span class="tick-dot">✦</span>
+      <span>قطن مصري 400 جرام</span><span class="tick-dot">✦</span>
+      <span>توصيل مجاني فوق 1500 ج.م</span><span class="tick-dot">✦</span>
+      <span>استبدال 14 يوم</span><span class="tick-dot">✦</span>
+      <span>دفع عند الاستلام</span><span class="tick-dot">✦</span>
+      <span>قطن مصري 400 جرام</span><span class="tick-dot">✦</span>
+    </div>
+  </div>
+
+  <section class="products" id="products">
+    <div class="section-head">
+      <div>
+        <p class="kicker">الدروب كله</p>
+        <h2 class="section-title">ستة هوديز. خلاص.</h2>
+      </div>
+      <p class="section-note"><span id="prodCount">6</span> قطع · مقاسات S — XXL</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story-copy">
+      <p class="kicker">عن البراند</p>
+      <h2 class="section-title">بنعمل حاجة واحدة، صح.</h2>
+      <p>بلا قواعد بدأت من فكرة بسيطة: هودي واحد يتحب وتلبسه كل يوم، بدل دولاب كامل مفيش فيه حاجة بتقع في إيدك. بنعمل دفعة واحدة في السنة، بقطن مصري 400 جرام، قصّة أوفرسايز مظبوطة، وطبعة تتحمل الغسيل.</p>
+      <p>كل قطعة بتتقص وبتتخيط في ورشة في المحلة، وبتتشحن من القاهرة في 48 ساعة.</p>
+    </div>
+    <div class="story-stats">
+      <div class="stat"><span class="stat-n">400</span><span class="stat-l">جرام قطن مُمشّط</span></div>
+      <div class="stat"><span class="stat-n">6</span><span class="stat-l">ألوان في الدروب</span></div>
+      <div class="stat"><span class="stat-n">48</span><span class="stat-l">ساعة للشحن</span></div>
+      <div class="stat"><span class="stat-n">14</span><span class="stat-l">يوم استبدال</span></div>
+    </div>
+  </section>
+
+  <section class="sizes" id="sizes">
+    <div class="section-head">
+      <div>
+        <p class="kicker">دليل المقاسات</p>
+        <h2 class="section-title">القصّة أوفرسايز</h2>
+      </div>
+      <p class="section-note">المقاسات بالسنتيمتر · عرض الصدر × الطول</p>
+    </div>
+    <div class="size-table" id="sizeTable"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="foot-mark">
+      <span class="mark-word">بلا قواعد</span>
+      <span class="mark-latin">BILA QAWAED — CAIRO</span>
+    </div>
+    <div class="foot-links">
+      <a href="#products">الدروب</a>
+      <a href="#story">البراند</a>
+      <a href="#sizes">المقاسات</a>
+      <button type="button" class="linkish" id="footCart">السلة</button>
+    </div>
+    <p class="foot-credit">تصميم وتطوير: يوسف محمود</p>
+  </footer>
+</main>
+
+<!-- product sheet -->
+<div class="sheet" id="productSheet" hidden>
+  <div class="sheet-bg" data-close-sheet></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="pName">
+    <button class="sheet-close" type="button" data-close-sheet aria-label="إغلاق">✕</button>
+    <div class="p-media">
+      <div class="p-render" id="pRender"></div>
+      <div class="p-thumbs">
+        <button class="thumb is-on" type="button" data-view="front">أمامي</button>
+        <button class="thumb" type="button" data-view="back">خلفي</button>
+      </div>
+    </div>
+    <div class="p-info">
+      <p class="kicker" id="pTag">الأكثر طلباً</p>
+      <h2 class="p-name" id="pName">ستايل وبس</h2>
+      <p class="p-price" id="pPrice">890 ج.م</p>
+      <p class="p-desc" id="pDesc"></p>
+
+      <div class="p-block">
+        <span class="p-label">المقاس <button class="linkish" type="button" id="pSizeGuide">دليل المقاسات</button></span>
+        <div class="chips" id="pSizes"></div>
+      </div>
+
+      <div class="p-block">
+        <span class="p-label">الكمية</span>
+        <div class="qty">
+          <button type="button" data-q="-1" aria-label="أقل">−</button>
+          <span id="pQty">1</span>
+          <button type="button" data-q="1" aria-label="أكتر">+</button>
+        </div>
+      </div>
+
+      <button class="btn btn-dark btn-wide" type="button" id="pAdd">أضف للسلة</button>
+      <p class="p-note">دفع عند الاستلام · توصيل مجاني فوق 1500 ج.م · استبدال 14 يوم</p>
+
+      <div class="acc">
+        <details open>
+          <summary>الخامة والغسيل</summary>
+          <p>قطن مُمشّط 400 جرام، بطانة هود مزدوجة، كيسة جيب مخفية للموبايل. غسيل على 30°، بالعكس، بدون مكواة على الطبعة.</p>
+        </details>
+        <details>
+          <summary>التوصيل</summary>
+          <p>القاهرة والجيزة: 24–48 ساعة. باقي المحافظات: 2–4 أيام. الشحن 60 ج.م، ومجاني على أي طلب فوق 1500 ج.م.</p>
+        </details>
+        <details>
+          <summary>الاستبدال</summary>
+          <p>14 يوم من الاستلام، بشرط القطعة ما تكون اتغسلتش والكارت معلّق. المقاس غلط؟ بنستبدله ببلاش.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- cart drawer -->
+<div class="drawer" id="cartDrawer" hidden>
+  <div class="drawer-bg" data-close-cart></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="drawer-head">
+      <h2 id="cartTitle">السلة <span id="cartCount2">0</span></h2>
+      <button class="sheet-close" type="button" data-close-cart aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot">
+      <div class="row"><span>الإجمالي الفرعي</span><span id="subTotal">0 ج.م</span></div>
+      <div class="row"><span>الشحن</span><span id="shipFee">—</span></div>
+      <div class="row row-total"><span>الإجمالي</span><span id="grandTotal">0 ج.م</span></div>
+      <p class="free-hint" id="freeHint"></p>
+      <button class="btn btn-dark btn-wide" type="button" id="toCheckout">إتمام الطلب</button>
+    </div>
+  </aside>
+</div>
+
+<!-- checkout -->
+<div class="sheet" id="checkoutSheet" hidden>
+  <div class="sheet-bg" data-close-checkout></div>
+  <div class="checkout-panel" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <button class="sheet-close" type="button" data-close-checkout aria-label="إغلاق">✕</button>
+    <div id="checkoutForm">
+      <p class="kicker">الخطوة الأخيرة</p>
+      <h2 class="section-title" id="coTitle">بيانات التوصيل</h2>
+      <form id="orderForm" novalidate>
+        <label>الاسم بالكامل<input name="name" autocomplete="name" required placeholder="مثال: يوسف محمود"></label>
+        <label>رقم الموبايل<input name="phone" inputmode="tel" autocomplete="tel" required placeholder="01xxxxxxxxx"></label>
+        <label>المحافظة
+          <select name="gov" required id="govSelect"></select>
+        </label>
+        <label>العنوان بالتفصيل<input name="addr" required placeholder="الشارع، رقم العمارة، الدور، علامة مميزة"></label>
+        <label>ملاحظات (اختياري)<input name="note" placeholder="وقت مناسب للتوصيل؟"></label>
+        <div class="co-summary">
+          <div class="row"><span>القطع</span><span id="coItems">0</span></div>
+          <div class="row"><span>الشحن</span><span id="coShip">—</span></div>
+          <div class="row row-total"><span>الإجمالي (دفع عند الاستلام)</span><span id="coTotal">0 ج.م</span></div>
+        </div>
+        <p class="form-err" id="formErr" hidden></p>
+        <button class="btn btn-dark btn-wide" type="submit">تأكيد الطلب</button>
+      </form>
+    </div>
+    <div id="orderDone" hidden class="done">
+      <p class="kicker">تم</p>
+      <h2 class="section-title">طلبك وصلنا</h2>
+      <p class="done-num">رقم الطلب <strong id="orderNo"></strong></p>
+      <p>هنكلمك على الرقم اللي كتبته في خلال ساعة لتأكيد المقاس والعنوان. الدفع عند الاستلام.</p>
+      <button class="btn btn-dark" type="button" id="doneClose">تمام، أرجع للدروب</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
