@@ -273,16 +273,31 @@
     $$('.thumb').forEach(t => t.classList.toggle('is-on', t.dataset.view === currentView));
   }
 
+  /* the piece turns around by itself while its page is open */
+  let spinTimer = null;
+  function startSpin() {
+    clearInterval(spinTimer);
+    spinTimer = setInterval(() => {
+      if (sheet.hidden || !current) return;
+      const r = $('#pRender');
+      r.style.opacity = '0';
+      setTimeout(() => { currentView = currentView === 'front' ? 'back' : 'front'; renderProduct(); r.style.opacity = '1'; }, 320);
+    }, 2800);
+  }
+  function stopSpin() { clearInterval(spinTimer); spinTimer = null; }
+
   function openProduct(id) {
     current = byId(id);
     currentSize = 'M'; currentQty = 1; currentView = 'front';
     renderProduct();
     sheet.hidden = false;
     document.body.style.overflow = 'hidden';
+    const r = $('#pRender'); if (r) r.style.opacity = '1';
+    startSpin();
   }
 
   $$('.thumb').forEach(t => t.addEventListener('click', () => { currentView = t.dataset.view; renderProduct(); }));
-  $$('[data-close-sheet]').forEach(el => el.addEventListener('click', () => { sheet.hidden = true; document.body.style.overflow = ''; }));
+  $$('[data-close-sheet]').forEach(el => el.addEventListener('click', () => { sheet.hidden = true; document.body.style.overflow = ''; stopSpin(); }));
   $$('[data-q]').forEach(b => b.addEventListener('click', () => {
     currentQty = Math.max(1, Math.min(9, currentQty + Number(b.dataset.q)));
     $('#pQty').textContent = currentQty;
