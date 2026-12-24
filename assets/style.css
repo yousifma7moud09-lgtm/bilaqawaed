@@ -137,11 +137,18 @@ h1,h2,h3,p{margin:0}
   content:"";position:absolute;top:0;left:50%;width:7px;height:7px;border-radius:50%;
   transform:translate(-50%,-2px);background:#8d877c;
 }
-.rail-item .hoodie{transition:transform .55s cubic-bezier(.2,.85,.2,1)}
+.rail-item .hoodie{transition:transform .55s cubic-bezier(.2,.85,.2,1);transform-origin:50% 4%;
+  animation:swing 5.2s ease-in-out infinite}
+.rail-item:nth-child(2) .hoodie{animation-delay:-.7s;animation-duration:4.6s}
+.rail-item:nth-child(3) .hoodie{animation-delay:-1.4s;animation-duration:5.8s}
+.rail-item:nth-child(4) .hoodie{animation-delay:-2.1s;animation-duration:4.9s}
+.rail-item:nth-child(5) .hoodie{animation-delay:-2.8s;animation-duration:6.2s}
+.rail-item:nth-child(6) .hoodie{animation-delay:-3.5s;animation-duration:5.4s}
+.rail-item.is-on .hoodie{animation-duration:6.8s}
+@keyframes swing{0%,100%{transform:rotate(-3.2deg)}50%{transform:rotate(3.2deg)}}
 .rail-item.is-on{
   opacity:1;filter:none;transform:translateY(6px) scale(1.06);
 }
-.rail-item.is-on .hoodie{transform:rotate(-1.2deg)}
 .rail-item:hover{opacity:.85;filter:saturate(.9)}
 .rail-item.is-on:hover{opacity:1}
 .rail-meta{
@@ -253,7 +260,10 @@ h1,h2,h3,p{margin:0}
 .sheet-panel{display:flex;flex-direction:column}
 .p-media{background:var(--paper-2);padding:34px 18px 16px;display:flex;flex-direction:column;align-items:center}
 .p-render{width:min(62vw,260px)}
-.p-render .hoodie{width:100%}
+.p-render .hoodie{width:100%;animation:pfloat 6s ease-in-out infinite}
+@keyframes pfloat{0%,100%{transform:translateY(0) rotate(-1.6deg)}50%{transform:translateY(-9px) rotate(1.6deg)}}
+.p-render{perspective:800px}
+.p-render .hoodie{transition:opacity .45s ease}
 .p-thumbs{display:flex;gap:8px;margin-top:14px}
 .thumb{
   font-size:11px;padding:6px 13px;border-radius:999px;background:transparent;
